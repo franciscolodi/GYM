@@ -61,4 +61,4 @@ date,entry_time,exit_time,duration_minutes,status
 2026-12-12,14:56:57,16:47:54,111.0,completa
 2026-12-13,16:17:16,18:26:12,128.9,completa
 2026-12-16,19:44:09,,,sin_salida
-2026-12-16,19:44:11,,,en_curso
+2026-12-16,19:44:11,21:44:48,120.6,completa
